@@ -1,5 +1,8 @@
 # Social Media App — Flutter + Supabase
 
+> [!NOTE]
+> This is a finished tutorial project, archived and no longer maintained. You're free to use the code.
+
 > A social media app with authentication, posts, and profiles — powered by Flutter and Supabase as the backend.
 
 ![Screenshot](https://github.com/user-attachments/assets/e8810aef-7a68-46f6-a357-fa3718f5e882)
